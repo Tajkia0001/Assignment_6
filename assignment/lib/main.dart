@@ -1,26 +1,22 @@
 import 'package:flutter/material.dart';
+import 'home_page.dart';
+
+
 
 void main() {
-  runApp(
-     MyApp()
-     );
+  runApp(const MyApp());
 }
 
 class MyApp extends StatelessWidget {
- 
-  // This widget is the root of your application.
+  const MyApp({super.key});
+
   @override
   Widget build(BuildContext context) {
     return MaterialApp(
-      home: Scaffold(
-      backgroundColor: Colors.blueAccent,
-      appBar: AppBar(
-        title:Text('Hello'),
-        backgroundColor: Colors.blueGrey,
-        ),
-      
-        
-      ),
+      debugShowCheckedModeBanner: false,
+      title: 'Demo App',
+      theme: ThemeData(primarySwatch: Colors.blue),
+      home: const HomePage(),
     );
   }
 }
